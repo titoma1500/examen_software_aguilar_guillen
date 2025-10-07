@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E1173DED-66BA-45CB-ABDC-1C02A5E46267}|examen_software_aguilar_guillen\\examen_software_aguilar_guillen.csproj|c:\\users\\user\\desktop\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\imethodag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E1173DED-66BA-45CB-ABDC-1C02A5E46267}|examen_software_aguilar_guillen\\examen_software_aguilar_guillen.csproj|solutionrelative:examen_software_aguilar_guillen\\imethodag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E1173DED-66BA-45CB-ABDC-1C02A5E46267}|examen_software_aguilar_guillen\\examen_software_aguilar_guillen.csproj|c:\\users\\user\\desktop\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\imethod_ag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1173DED-66BA-45CB-ABDC-1C02A5E46267}|examen_software_aguilar_guillen\\examen_software_aguilar_guillen.csproj|solutionrelative:examen_software_aguilar_guillen\\imethod_ag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1173DED-66BA-45CB-ABDC-1C02A5E46267}|examen_software_aguilar_guillen\\examen_software_aguilar_guillen.csproj|c:\\users\\user\\desktop\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\inotification_ag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1173DED-66BA-45CB-ABDC-1C02A5E46267}|examen_software_aguilar_guillen\\examen_software_aguilar_guillen.csproj|solutionrelative:examen_software_aguilar_guillen\\inotification_ag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E1173DED-66BA-45CB-ABDC-1C02A5E46267}|examen_software_aguilar_guillen\\examen_software_aguilar_guillen.csproj|c:\\users\\user\\desktop\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -18,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,20 +30,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "IMethodAG.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\IMethodAG.cs",
-              "RelativeDocumentMoniker": "examen_software_aguilar_guillen\\IMethodAG.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\IMethodAG.cs",
-              "RelativeToolTip": "examen_software_aguilar_guillen\\IMethodAG.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "INotification_AG.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\INotification_AG.cs",
+              "RelativeDocumentMoniker": "examen_software_aguilar_guillen\\INotification_AG.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\INotification_AG.cs",
+              "RelativeToolTip": "examen_software_aguilar_guillen\\INotification_AG.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T15:36:13.24Z",
+              "WhenOpened": "2025-10-07T15:48:10.275Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "IMethod_AG.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\IMethod_AG.cs",
+              "RelativeDocumentMoniker": "examen_software_aguilar_guillen\\IMethod_AG.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\IMethod_AG.cs",
+              "RelativeToolTip": "examen_software_aguilar_guillen\\IMethod_AG.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T15:42:43.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\examen_software_aguilar_guillen\\Program.cs",
               "RelativeDocumentMoniker": "examen_software_aguilar_guillen\\Program.cs",

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("examen_software_aguilar_guillen")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a34b4df77956c52144d6356a889e6ed8c407a4e2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+765e2d1002c782ae770c4b90b31f02a6926550a5")]
 [assembly: System.Reflection.AssemblyProductAttribute("examen_software_aguilar_guillen")]
 [assembly: System.Reflection.AssemblyTitleAttribute("examen_software_aguilar_guillen")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
