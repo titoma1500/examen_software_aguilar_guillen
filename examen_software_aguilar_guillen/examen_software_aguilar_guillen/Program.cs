@@ -45,7 +45,7 @@ internal class Program
             Console.WriteLine("=================================");
         }
 
-        Console.WriteLine("Presione cualquier tecla para salir...");
-        Console.ReadKey();
+        Console.WriteLine("Fin");
+ 
     }
 }
